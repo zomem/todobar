@@ -1,0 +1,159 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project ToDoBar.xcodeproj -scheme ToDoBar -configuration Debug -derivedDataPath .derived_data CODE_SIGNING_ALLOWED=NO CODE_SIGNING_IDENTITY= CODE_SIGNING_REQUIRED=NO DEVELOPMENT_TEAM= build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_IDENTITY = 
+    CODE_SIGNING_REQUIRED = NO
+    DEVELOPMENT_TEAM = 
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  HotKey: https://github.com/soffes/HotKey @ master (c136627)
+  Defaults: https://github.com/sindresorhus/Defaults @ main (981ccb0)
+  LaunchAtLogin: https://github.com/sindresorhus/LaunchAtLogin-Modern @ main (9c41991)
+
+2025-11-09 19:27:11.435 xcodebuild[77327:5545713] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:macOS, arch:arm64, id:00008122-001145541131001C, name:My Mac }
+{ platform:macOS, arch:x86_64, id:00008122-001145541131001C, name:My Mac }
+{ platform:macOS, name:Any Mac }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (7 targets)
+    Target 'ToDoBar' in project 'ToDoBar'
+        ➜ Explicit dependency on target 'LaunchAtLogin' in project 'LaunchAtLogin'
+        ➜ Explicit dependency on target 'HotKey' in project 'HotKey'
+        ➜ Explicit dependency on target 'Defaults' in project 'Defaults'
+    Target 'Defaults' in project 'Defaults'
+        ➜ Explicit dependency on target 'Defaults' in project 'Defaults'
+    Target 'Defaults' in project 'Defaults' (no dependencies)
+    Target 'HotKey' in project 'HotKey'
+        ➜ Explicit dependency on target 'HotKey' in project 'HotKey'
+    Target 'HotKey' in project 'HotKey' (no dependencies)
+    Target 'LaunchAtLogin' in project 'LaunchAtLogin'
+        ➜ Explicit dependency on target 'LaunchAtLogin' in project 'LaunchAtLogin'
+    Target 'LaunchAtLogin' in project 'LaunchAtLogin' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+SwiftDriver ToDoBar normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ToDoBar -Onone -enforce-exclusivity\=checked @/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk -target arm64-apple-macos13.0 -g -module-cache-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug -F /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug/PackageFrameworks -F /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug/PackageFrameworks -F /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug/PackageFrameworks -F /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug -emit-localized-strings -emit-localized-strings-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -output-file-map /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/ModuleCache.noindex -sdk-module-cache-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/zj/zjLocal/rust/ToDoBar/.derived_data/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar_const_extract_protocols.json -Xcc -iquote -Xcc /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/ToDoBar-generated-files.hmap -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/ToDoBar-own-target-headers.hmap -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/ToDoBar-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar-3c72d9df54fd61742b2992da97e89ce7-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/ToDoBar-project-headers.hmap -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug/include -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/DerivedSources-normal/arm64 -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/DerivedSources/arm64 -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar-Swift.h -working-directory /Users/zj/zjLocal/rust/ToDoBar -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ ToDo.swift,\ TodoList.swift,\ ReorderButton.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/ToDo.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/TodoList.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/ReorderButton.swift (in target 'ToDoBar' from project 'ToDoBar')
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/ToDo.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/TodoList.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/ReorderButton.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 Compiling\ EditableTodoItem.swift,\ MenuView.swift,\ TodoItemButton.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/EditableTodoItem.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/MenuView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/TodoItemButton.swift (in target 'ToDoBar' from project 'ToDoBar')
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/EditableTodoItem.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/MenuView.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/TodoItemButton.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 Compiling\ DeleteButton.swift,\ ContentView.swift,\ TodoItemView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/DeleteButton.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/ContentView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/TodoItemView.swift (in target 'ToDoBar' from project 'ToDoBar')
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/DeleteButton.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/ContentView.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/TodoItemView.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 Compiling\ AboutView.swift,\ MarkdownStore.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/AboutView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/MarkdownStore.swift (in target 'ToDoBar' from project 'ToDoBar')
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/AboutView.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/MarkdownStore.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 Compiling\ LiquidGlassBackground.swift,\ GeneratedAssetSymbols.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/LiquidGlassBackground.swift /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'ToDoBar' from project 'ToDoBar')
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/LiquidGlassBackground.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 Compiling\ AppDelegate.swift,\ Extensions.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/AppDelegate.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/Extensions.swift (in target 'ToDoBar' from project 'ToDoBar')
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/AppDelegate.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/Extensions.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 Compiling\ FolderBar.swift,\ VisualEffectView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/FolderBar.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/VisualEffectView.swift (in target 'ToDoBar' from project 'ToDoBar')
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/FolderBar.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftCompile normal arm64 /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/VisualEffectView.swift (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ ToDoBar (in target 'ToDoBar' from project 'ToDoBar')
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -emit-module -experimental-skip-non-inlinable-function-bodies-without-types /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/EditableTodoItem.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/MenuView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/TodoItemButton.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/ToDo.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/TodoList.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/ReorderButton.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/AppPromotionView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/NewTodoField.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/AppView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/DeleteButton.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/ContentView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/TodoItemView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/AppDelegate.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/Extensions.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/AboutView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/MarkdownStore.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/FolderBar.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/VisualEffectView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/LiquidGlassBackground.swift /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/DerivedSources/GeneratedAssetSymbols.swift -target arm64-apple-macos13.0 -module-can-import-version AppKit 2685.20.119 2685.20.119 -module-can-import-version DeveloperToolsSupport 23.0.4 23.0.4 -module-can-import-version SwiftUI 7.1.13.1 7.1.13 -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libFoundationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#FoundationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libObservationMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#ObservationMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libPreviewsMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#PreviewsMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftMacros -load-resolved-plugin /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib/swift/host/plugins/libSwiftUIMacros.dylib\#/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/bin/swift-plugin-server\#SwiftUIMacros -disable-implicit-swift-modules -Xcc -fno-implicit-modules -Xcc -fno-implicit-module-maps -explicit-swift-module-map-file /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar-dependencies-1.json -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.1.sdk -I /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug -F /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug/PackageFrameworks -F /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug/PackageFrameworks -F /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug/PackageFrameworks -F /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug -no-color-diagnostics -Xcc -fno-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=4 -module-cache-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -swift-version 5 -enforce-exclusivity\=checked -Onone -D DEBUG -serialize-debugging-options -const-gather-protocols-file /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar_const_extract_protocols.json -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/zj/zjLocal/rust/ToDoBar/.derived_data/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/zj/zjLocal/rust/ToDoBar -enable-anonymous-context-mangled-names -file-compilation-dir /Users/zj/zjLocal/rust/ToDoBar -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/ToDoBar-generated-files.hmap -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/ToDoBar-own-target-headers.hmap -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/ToDoBar-all-non-framework-target-headers.hmap -Xcc -ivfsoverlay -Xcc /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar-3c72d9df54fd61742b2992da97e89ce7-VFS/all-product-headers.yaml -Xcc -iquote -Xcc /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/ToDoBar-project-headers.hmap -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Products/Debug/include -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/DerivedSources-normal/arm64 -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/DerivedSources/arm64 -Xcc -I/Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/DerivedSources -Xcc -DDEBUG\=1 -no-auto-bridging-header-chaining -module-name ToDoBar -frontend-parseable-output -disable-clang-spi -target-sdk-version 26.1 -target-sdk-name macosx26.1 -clang-target arm64-apple-macos26.1 -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -emit-module-doc-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar.swiftdoc -emit-module-source-info-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar.swiftsourceinfo -emit-objc-header-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar-Swift.h -serialize-diagnostics-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar-primary-emit-module.dia -emit-dependencies-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar-primary-emit-module.d -o /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar.swiftmodule -emit-abi-descriptor-path /Users/zj/zjLocal/rust/ToDoBar/.derived_data/Build/Intermediates.noindex/ToDoBar.build/Debug/ToDoBar.build/Objects-normal/arm64/ToDoBar.abi.json
+
+EmitSwiftModule normal arm64 (in target 'ToDoBar' from project 'ToDoBar')
+    cd /Users/zj/zjLocal/rust/ToDoBar
+    
+/Users/zj/zjLocal/rust/ToDoBar/ToDoBar/AppDelegate.swift:20:31: error: cannot find type 'EventMonitor' in scope
+    private var eventMonitor: EventMonitor?
+                              ^~~~~~~~~~~~
+
+SwiftCompile normal arm64 Compiling\ AppPromotionView.swift,\ NewTodoField.swift,\ AppView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/AppPromotionView.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/NewTodoField.swift /Users/zj/zjLocal/rust/ToDoBar/ToDoBar/view/AppView.swift (in target 'ToDoBar' from project 'ToDoBar')
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftEmitModule normal arm64 Emitting\ module\ for\ ToDoBar (in target 'ToDoBar' from project 'ToDoBar')
+	EmitSwiftModule normal arm64 (in target 'ToDoBar' from project 'ToDoBar')
+	Building project ToDoBar with scheme ToDoBar and configuration Debug
+(3 failures)

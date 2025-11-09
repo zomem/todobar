@@ -1,0 +1,55 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project ToDoBar.xcodeproj -scheme ToDoBar -configuration Debug -derivedDataPath .derived_data CODE_SIGNING_ALLOWED=NO CODE_SIGNING_IDENTITY= CODE_SIGNING_REQUIRED=NO DEVELOPMENT_TEAM= build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_IDENTITY = 
+    CODE_SIGNING_REQUIRED = NO
+    DEVELOPMENT_TEAM = 
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  LaunchAtLogin: https://github.com/sindresorhus/LaunchAtLogin-Modern @ main (9c41991)
+  HotKey: https://github.com/soffes/HotKey @ master (c136627)
+  Defaults: https://github.com/sindresorhus/Defaults @ main (981ccb0)
+
+2025-11-09 19:28:51.934 xcodebuild[80244:5550656] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:macOS, arch:arm64, id:00008122-001145541131001C, name:My Mac }
+{ platform:macOS, arch:x86_64, id:00008122-001145541131001C, name:My Mac }
+{ platform:macOS, name:Any Mac }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (7 targets)
+    Target 'ToDoBar' in project 'ToDoBar'
+        ➜ Explicit dependency on target 'LaunchAtLogin' in project 'LaunchAtLogin'
+        ➜ Explicit dependency on target 'HotKey' in project 'HotKey'
+        ➜ Explicit dependency on target 'Defaults' in project 'Defaults'
+    Target 'Defaults' in project 'Defaults'
+        ➜ Explicit dependency on target 'Defaults' in project 'Defaults'
+    Target 'Defaults' in project 'Defaults' (no dependencies)
+    Target 'HotKey' in project 'HotKey'
+        ➜ Explicit dependency on target 'HotKey' in project 'HotKey'
+    Target 'HotKey' in project 'HotKey' (no dependencies)
+    Target 'LaunchAtLogin' in project 'LaunchAtLogin'
+        ➜ Explicit dependency on target 'LaunchAtLogin' in project 'LaunchAtLogin'
+    Target 'LaunchAtLogin' in project 'LaunchAtLogin' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+** BUILD SUCCEEDED **
+

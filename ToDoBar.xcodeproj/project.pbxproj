@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		76181DC02D6D370D00D4D7CB /* TodoList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DBF2D6D370D00D4D7CB /* TodoList.swift */; };
+		76181DC32D6D374400D4D7CB /* TodoItemButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DC22D6D374400D4D7CB /* TodoItemButton.swift */; };
+		76181DC52D6D375900D4D7CB /* EditableTodoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DC42D6D375900D4D7CB /* EditableTodoItem.swift */; };
+		76181DC72D6D377300D4D7CB /* TodoItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DC62D6D377300D4D7CB /* TodoItemView.swift */; };
+		76181DC92D6D378D00D4D7CB /* DeleteButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DC82D6D378D00D4D7CB /* DeleteButton.swift */; };
+		76181DCB2D6D37A100D4D7CB /* NewTodoField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DCA2D6D37A100D4D7CB /* NewTodoField.swift */; };
+		76181DCD2D6D37B300D4D7CB /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DCC2D6D37B300D4D7CB /* MenuView.swift */; };
+		76181DCF2D6D3AED00D4D7CB /* ReorderButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DCE2D6D3AED00D4D7CB /* ReorderButton.swift */; };
+		76181DD12D6D443200D4D7CB /* AppPromotionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DD02D6D443200D4D7CB /* AppPromotionView.swift */; };
+		76181DD32D6D447100D4D7CB /* AppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DD22D6D447100D4D7CB /* AppView.swift */; };
+		76B1F8DA28B70DE80027F7C8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B1F8D928B70DE80027F7C8 /* AppDelegate.swift */; };
+		76B1F8DE28B70DE90027F7C8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 76B1F8DD28B70DE90027F7C8 /* Assets.xcassets */; };
+		76B1F8E128B70DE90027F7C8 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 76B1F8DF28B70DE90027F7C8 /* Main.storyboard */; };
+		76B1F8E928B70E650027F7C8 /* ToDo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B1F8E828B70E650027F7C8 /* ToDo.swift */; };
+		76B1F8EB28B70E850027F7C8 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B1F8EA28B70E850027F7C8 /* Extensions.swift */; };
+		76B1F8ED28B70EA10027F7C8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B1F8EC28B70EA10027F7C8 /* ContentView.swift */; };
+		76B1F8F028B70EDC0027F7C8 /* Defaults in Frameworks */ = {isa = PBXBuildFile; productRef = 76B1F8EF28B70EDC0027F7C8 /* Defaults */; };
+		76B1F8F328B70EE90027F7C8 /* HotKey in Frameworks */ = {isa = PBXBuildFile; productRef = 76B1F8F228B70EE90027F7C8 /* HotKey */; };
+		76BD41E32A58602400859EA7 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76BD41E22A58602400859EA7 /* AboutView.swift */; };
+		76F83BFC2B070112002B7EFC /* LaunchAtLogin in Frameworks */ = {isa = PBXBuildFile; productRef = 76F83BFB2B070112002B7EFC /* LaunchAtLogin */; };
+		76181DD82D6D500100D4D7CB /* MarkdownStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DD72D6D500000D4D7CB /* MarkdownStore.swift */; };
+		76181DF12D6D5A0000D4D7CB /* FolderBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DF02D6D5A0000D4D7CB /* FolderBar.swift */; };
+		76181DF42D6D5A5500D4D7CB /* VisualEffectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DF32D6D5A5500D4D7CB /* VisualEffectView.swift */; };
+		76181DF62D6D5B2F00D4D7CB /* LiquidGlassBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181DF52D6D5B2F00D4D7CB /* LiquidGlassBackground.swift */; };
+		76181E012D6D5CFF00D4D7CB /* EventMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76181E002D6D5CFF00D4D7CB /* EventMonitor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		76181DBF2D6D370D00D4D7CB /* TodoList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoList.swift; sourceTree = "<group>"; };
+		76181DC22D6D374400D4D7CB /* TodoItemButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoItemButton.swift; sourceTree = "<group>"; };
+		76181DC42D6D375900D4D7CB /* EditableTodoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditableTodoItem.swift; sourceTree = "<group>"; };
+		76181DC62D6D377300D4D7CB /* TodoItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoItemView.swift; sourceTree = "<group>"; };
+		76181DC82D6D378D00D4D7CB /* DeleteButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteButton.swift; sourceTree = "<group>"; };
+		76181DCA2D6D37A100D4D7CB /* NewTodoField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewTodoField.swift; sourceTree = "<group>"; };
+		76181DCC2D6D37B300D4D7CB /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		76181DCE2D6D3AED00D4D7CB /* ReorderButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReorderButton.swift; sourceTree = "<group>"; };
+		76181DD02D6D443200D4D7CB /* AppPromotionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPromotionView.swift; sourceTree = "<group>"; };
+		76181DD22D6D447100D4D7CB /* AppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppView.swift; sourceTree = "<group>"; };
+		76181DF02D6D5A0000D4D7CB /* FolderBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderBar.swift; sourceTree = "<group>"; };
+		76181DD72D6D500000D4D7CB /* MarkdownStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownStore.swift; sourceTree = "<group>"; };
+		76B1F8D628B70DE80027F7C8 /* ToDoBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		76B1F8D928B70DE80027F7C8 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		76B1F8DD28B70DE90027F7C8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		76B1F8E028B70DE90027F7C8 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		76B1F8E228B70DE90027F7C8 /* ToDoBar.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ToDoBar.entitlements; sourceTree = "<group>"; };
+		76B1F8E828B70E650027F7C8 /* ToDo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToDo.swift; sourceTree = "<group>"; };
+		76B1F8EA28B70E850027F7C8 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		76B1F8EC28B70EA10027F7C8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		76BD41E22A58602400859EA7 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		76181DF32D6D5A5500D4D7CB /* VisualEffectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualEffectView.swift; sourceTree = "<group>"; };
+		76181DF52D6D5B2F00D4D7CB /* LiquidGlassBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidGlassBackground.swift; sourceTree = "<group>"; };
+		76181E002D6D5CFF00D4D7CB /* EventMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventMonitor.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		76B1F8D328B70DE80027F7C8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76F83BFC2B070112002B7EFC /* LaunchAtLogin in Frameworks */,
+				76B1F8F328B70EE90027F7C8 /* HotKey in Frameworks */,
+				76B1F8F028B70EDC0027F7C8 /* Defaults in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		76181DC12D6D371300D4D7CB /* view */ = {
+			isa = PBXGroup;
+			children = (
+				76B1F8EC28B70EA10027F7C8 /* ContentView.swift */,
+				76BD41E22A58602400859EA7 /* AboutView.swift */,
+				76181DBF2D6D370D00D4D7CB /* TodoList.swift */,
+				76181DC22D6D374400D4D7CB /* TodoItemButton.swift */,
+				76181DC42D6D375900D4D7CB /* EditableTodoItem.swift */,
+				76181DC62D6D377300D4D7CB /* TodoItemView.swift */,
+				76181DC82D6D378D00D4D7CB /* DeleteButton.swift */,
+				76181DCA2D6D37A100D4D7CB /* NewTodoField.swift */,
+				76181DCC2D6D37B300D4D7CB /* MenuView.swift */,
+				76181DCE2D6D3AED00D4D7CB /* ReorderButton.swift */,
+				76181DD02D6D443200D4D7CB /* AppPromotionView.swift */,
+				76181DD22D6D447100D4D7CB /* AppView.swift */,
+				76181DF02D6D5A0000D4D7CB /* FolderBar.swift */,
+				76181DF32D6D5A5500D4D7CB /* VisualEffectView.swift */,
+				76181DF52D6D5B2F00D4D7CB /* LiquidGlassBackground.swift */,
+			);
+			path = view;
+			sourceTree = "<group>";
+		};
+		76B1F8CD28B70DE80027F7C8 = {
+			isa = PBXGroup;
+			children = (
+				76B1F8D828B70DE80027F7C8 /* ToDoBar */,
+				76B1F8D728B70DE80027F7C8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		76B1F8D728B70DE80027F7C8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				76B1F8D628B70DE80027F7C8 /* ToDoBar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		76B1F8D828B70DE80027F7C8 /* ToDoBar */ = {
+			isa = PBXGroup;
+			children = (
+				76181DC12D6D371300D4D7CB /* view */,
+				76B1F8D928B70DE80027F7C8 /* AppDelegate.swift */,
+				76B1F8DD28B70DE90027F7C8 /* Assets.xcassets */,
+				76B1F8DF28B70DE90027F7C8 /* Main.storyboard */,
+				76B1F8E228B70DE90027F7C8 /* ToDoBar.entitlements */,
+				76B1F8E828B70E650027F7C8 /* ToDo.swift */,
+				76B1F8EA28B70E850027F7C8 /* Extensions.swift */,
+				76181DD72D6D500000D4D7CB /* MarkdownStore.swift */,
+				76181E002D6D5CFF00D4D7CB /* EventMonitor.swift */,
+			);
+			path = ToDoBar;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		76B1F8D528B70DE80027F7C8 /* ToDoBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 76B1F8E528B70DE90027F7C8 /* Build configuration list for PBXNativeTarget "ToDoBar" */;
+			buildPhases = (
+				76B1F8D228B70DE80027F7C8 /* Sources */,
+				76B1F8D328B70DE80027F7C8 /* Frameworks */,
+				76B1F8D428B70DE80027F7C8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ToDoBar;
+			packageProductDependencies = (
+				76B1F8EF28B70EDC0027F7C8 /* Defaults */,
+				76B1F8F228B70EE90027F7C8 /* HotKey */,
+				76F83BFB2B070112002B7EFC /* LaunchAtLogin */,
+			);
+			productName = ToDoBar;
+			productReference = 76B1F8D628B70DE80027F7C8 /* ToDoBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		76B1F8CE28B70DE80027F7C8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1310;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					76B1F8D528B70DE80027F7C8 = {
+						CreatedOnToolsVersion = 13.1;
+					};
+				};
+			};
+			buildConfigurationList = 76B1F8D128B70DE80027F7C8 /* Build configuration list for PBXProject "ToDoBar" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 76B1F8CD28B70DE80027F7C8;
+			packageReferences = (
+				76B1F8EE28B70EDC0027F7C8 /* XCRemoteSwiftPackageReference "Defaults" */,
+				76B1F8F128B70EE90027F7C8 /* XCRemoteSwiftPackageReference "HotKey" */,
+				76F83BFA2B070112002B7EFC /* XCRemoteSwiftPackageReference "LaunchAtLogin-Modern" */,
+			);
+			productRefGroup = 76B1F8D728B70DE80027F7C8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				76B1F8D528B70DE80027F7C8 /* ToDoBar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		76B1F8D428B70DE80027F7C8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76B1F8DE28B70DE90027F7C8 /* Assets.xcassets in Resources */,
+				76B1F8E128B70DE90027F7C8 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		76B1F8D228B70DE80027F7C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76181DC52D6D375900D4D7CB /* EditableTodoItem.swift in Sources */,
+				76181DCD2D6D37B300D4D7CB /* MenuView.swift in Sources */,
+				76181DC32D6D374400D4D7CB /* TodoItemButton.swift in Sources */,
+				76B1F8E928B70E650027F7C8 /* ToDo.swift in Sources */,
+				76181DC02D6D370D00D4D7CB /* TodoList.swift in Sources */,
+				76181DCF2D6D3AED00D4D7CB /* ReorderButton.swift in Sources */,
+				76181DD12D6D443200D4D7CB /* AppPromotionView.swift in Sources */,
+				76181DCB2D6D37A100D4D7CB /* NewTodoField.swift in Sources */,
+				76181DD32D6D447100D4D7CB /* AppView.swift in Sources */,
+				76181DC92D6D378D00D4D7CB /* DeleteButton.swift in Sources */,
+				76B1F8ED28B70EA10027F7C8 /* ContentView.swift in Sources */,
+				76181DC72D6D377300D4D7CB /* TodoItemView.swift in Sources */,
+				76B1F8DA28B70DE80027F7C8 /* AppDelegate.swift in Sources */,
+				76B1F8EB28B70E850027F7C8 /* Extensions.swift in Sources */,
+				76BD41E32A58602400859EA7 /* AboutView.swift in Sources */,
+				76181DD82D6D500100D4D7CB /* MarkdownStore.swift in Sources */,
+				76181DF12D6D5A0000D4D7CB /* FolderBar.swift in Sources */,
+				76181DF42D6D5A5500D4D7CB /* VisualEffectView.swift in Sources */,
+				76181DF62D6D5B2F00D4D7CB /* LiquidGlassBackground.swift in Sources */,
+				76181E012D6D5CFF00D4D7CB /* EventMonitor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		76B1F8DF28B70DE90027F7C8 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				76B1F8E028B70DE90027F7C8 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		76B1F8E328B70DE90027F7C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		76B1F8E428B70DE90027F7C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		76B1F8E628B70DE90027F7C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ToDoBar/ToDoBar.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = UV3HUS49VJ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pavelmakhov.ToDoBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		76B1F8E728B70DE90027F7C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ToDoBar/ToDoBar.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = UV3HUS49VJ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pavelmakhov.ToDoBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		76B1F8D128B70DE80027F7C8 /* Build configuration list for PBXProject "ToDoBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				76B1F8E328B70DE90027F7C8 /* Debug */,
+				76B1F8E428B70DE90027F7C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		76B1F8E528B70DE90027F7C8 /* Build configuration list for PBXNativeTarget "ToDoBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				76B1F8E628B70DE90027F7C8 /* Debug */,
+				76B1F8E728B70DE90027F7C8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		76B1F8EE28B70EDC0027F7C8 /* XCRemoteSwiftPackageReference "Defaults" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/Defaults";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		76B1F8F128B70EE90027F7C8 /* XCRemoteSwiftPackageReference "HotKey" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/soffes/HotKey";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+		76F83BFA2B070112002B7EFC /* XCRemoteSwiftPackageReference "LaunchAtLogin-Modern" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/LaunchAtLogin-Modern";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		76B1F8EF28B70EDC0027F7C8 /* Defaults */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 76B1F8EE28B70EDC0027F7C8 /* XCRemoteSwiftPackageReference "Defaults" */;
+			productName = Defaults;
+		};
+		76B1F8F228B70EE90027F7C8 /* HotKey */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 76B1F8F128B70EE90027F7C8 /* XCRemoteSwiftPackageReference "HotKey" */;
+			productName = HotKey;
+		};
+		76F83BFB2B070112002B7EFC /* LaunchAtLogin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 76F83BFA2B070112002B7EFC /* XCRemoteSwiftPackageReference "LaunchAtLogin-Modern" */;
+			productName = LaunchAtLogin;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 76B1F8CE28B70DE80027F7C8 /* Project object */;
+}
